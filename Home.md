@@ -19,7 +19,6 @@ rosservice call /supervisor_ros/getProcessInfo "name: roscamera"
 
 **NOTE:** ROS does not support default values in Service calls, thus all the default values defined in the original documentation of supervisor are lost in ROS. This means that you have to explicitly define all the arguments every time you call a ROS service.
 
-<br/>
-* Services: Status and Control
-* Services: Process Control
-* Services: Process Logging
+* [Services: Status and Control](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Status-and-Control)
+* [Services: Process Control](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Process-Control)
+* [Services: Process Logging](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Process-Logging)
