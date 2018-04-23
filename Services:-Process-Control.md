@@ -3,6 +3,8 @@ Get info about a process named name.
 
 ROS Service: [GetProcessInfo](https://github.com/afdaniele/supervisor_ros/blob/master/srv/GetProcessInfo.srv)
 <br/>
+**NOTE:** The response of this service is a [ProcessInfo](https://github.com/afdaniele/supervisor_ros/blob/master/msg/ProcessInfo.msg) message.
+<br/>
 Original Documentation: [link](http://supervisord.org/api.html#supervisor.rpcinterface.SupervisorNamespaceRPCInterface.getProcessInfo)
 
 ***
@@ -11,6 +13,8 @@ Original Documentation: [link](http://supervisord.org/api.html#supervisor.rpcint
 Get info about all processes.
 
 ROS Service: [GetAllProcessInfo](https://github.com/afdaniele/supervisor_ros/blob/master/srv/GetAllProcessInfo.srv)
+<br/>
+**NOTE:** The response of this service is a list of [ProcessInfo](https://github.com/afdaniele/supervisor_ros/blob/master/msg/ProcessInfo.msg) messages.
 <br/>
 Original Documentation: [link](http://supervisord.org/api.html#supervisor.rpcinterface.SupervisorNamespaceRPCInterface.getAllProcessInfo)
 
@@ -44,7 +48,7 @@ Original Documentation: [link](http://supervisord.org/api.html#supervisor.rpcint
 
 ***
 
-#### stopProcess(name, wait=True)
+#### stopProcess(name, wait)
 Stop a process named by name.
 
 ROS Service: [StopProcess](https://github.com/afdaniele/supervisor_ros/blob/master/srv/StopProcess.srv)
