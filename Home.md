@@ -12,7 +12,7 @@
 You can interact with the `supervisor` back-end simply by calling a ROS service and passing the arguments as a YAML string. For example,
 
 ```
-rosservice call /supervisor_ros/getProcessInfo "name: roscamera"
+rosservice call /supervisor_ros/getProcessInfo "{name: roscamera}"
 ```
 
 ## Services
