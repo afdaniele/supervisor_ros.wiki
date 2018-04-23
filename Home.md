@@ -22,3 +22,5 @@ rosservice call /supervisor_ros/getProcessInfo "name: roscamera"
 * [Services: Status and Control](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Status-and-Control)
 * [Services: Process Control](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Process-Control)
 * [Services: Process Logging](https://github.com/afdaniele/supervisor_ros/wiki/Services:-Process-Logging)
+
+**NOTE:** The _System Methods_ defined by supervisor are not implemented in `supervisor_ros` because they are already provided by ROS (e.g., `rosservice list`).
